@@ -1,0 +1,274 @@
+{
+  "placeholderImages": [
+    {
+      "id": "prod_img_1",
+      "description": "Piattos chips",
+      "imageUrl": "https://images.unsplash.com/photo-1640958905846-e92ea71bdfdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3RhdG8lMjBjaGlwc3xlbnwwfHx8fDE3NjQ3NjQ5ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "potato chips"
+    },
+    {
+      "id": "prod_img_2",
+      "description": "Nova chips",
+      "imageUrl": "https://images.unsplash.com/photo-1716213377737-8fc32d6894f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtdWx0aWdyYWluJTIwc25hY2t8ZW58MHx8fHwxNzY0ODU1ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "multigrain snack"
+    },
+    {
+      "id": "prod_img_3",
+      "description": "Roller Coaster snack",
+      "imageUrl": "https://images.unsplash.com/photo-1592171068800-4051def45b6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyaW5nJTIwc25hY2t8ZW58MHx8fHwxNzY0ODU1ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ring snack"
+    },
+    {
+      "id": "prod_img_4",
+      "description": "Mang Juan Chicharon",
+      "imageUrl": "https://images.unsplash.com/photo-1707056706361-65698ea41155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cG9yayUyMHJpbmRzfGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pork rinds"
+    },
+    {
+      "id": "prod_img_5",
+      "description": "Ding Dong Mixed Nuts",
+      "imageUrl": "https://images.unsplash.com/photo-1542990253-a781e04c0082?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtaXhlZCUyMG51dHN8ZW58MHx8fHwxNzY0ODU1ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mixed nuts"
+    },
+    {
+      "id": "prod_img_6",
+      "description": "Mr. Chips snack",
+      "imageUrl": "https://images.unsplash.com/photo-1624364543955-9b3edc4aa0be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29ybiUyMGNoaXBzfGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn chips"
+    },
+    {
+      "id": "prod_img_7",
+      "description": "Choco Mucho bar",
+      "imageUrl": "https://images.unsplash.com/photo-1623068905214-f8b8f2222dde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hvY29sYXRlJTIwYmFyfGVufDB8fHx8MTc2NDgzNjM3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate bar"
+    },
+    {
+      "id": "prod_img_8",
+      "description": "Presto Cream Sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1760625142154-0d899eacedb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjcmVhbSUyMGNvb2tpZXxlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cream cookie"
+    },
+    {
+      "id": "prod_img_9",
+      "description": "Magic Creams",
+      "imageUrl": "https://images.unsplash.com/photo-1636986196800-501029e4758d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3JlYW0lMjBjcmFja2Vyc3xlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cream crackers"
+    },
+    {
+      "id": "prod_img_10",
+      "description": "Cheese Ring snack",
+      "imageUrl": "https://images.unsplash.com/photo-1677476155176-d2595a4eb9e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVlc2UlMjBzbmFja3xlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheese snack"
+    },
+    {
+      "id": "prod_img_11",
+      "description": "SkyFlakes crackers",
+      "imageUrl": "https://images.unsplash.com/photo-1690983318341-598b223c6560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2RhJTIwY3JhY2tlcnN8ZW58MHx8fHwxNzY0ODU1ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soda crackers"
+    },
+    {
+      "id": "prod_img_12",
+      "description": "Fita crackers",
+      "imageUrl": "https://images.unsplash.com/photo-1637016656745-c9c20c35b27f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3VuZCUyMGNyYWNrZXJzfGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "round crackers"
+    },
+    {
+      "id": "prod_img_13",
+      "description": "Rebisco Sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1669863379138-6aa077169421?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmFja2VyJTIwc2FuZHdpY2h8ZW58MHx8fHwxNzY0ODU1ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cracker sandwich"
+    },
+    {
+      "id": "prod_img_14",
+      "description": "Magic Flakes crackers",
+      "imageUrl": "https://images.unsplash.com/photo-1636986196800-501029e4758d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGxhaW4lMjBjcmFja2Vyc3xlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plain crackers"
+    },
+    {
+      "id": "prod_img_15",
+      "description": "Tiger Biscuit",
+      "imageUrl": "https://images.unsplash.com/photo-1622296999725-fd6600a7603c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbmVyZ3klMjBiaXNjdWl0fGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "energy biscuit"
+    },
+    {
+      "id": "prod_img_16",
+      "description": "Gardenia Loaf",
+      "imageUrl": "https://images.unsplash.com/photo-1626423642268-24cc183cbacb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbGljZWQlMjBicmVhZHxlbnwwfHx8fDE3NjQ3ODk3NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sliced bread"
+    },
+    {
+      "id": "prod_img_17",
+      "description": "White Rabbit candy",
+      "imageUrl": "https://images.unsplash.com/photo-1675062521165-737ab1f237e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaWxrJTIwY2FuZHl8ZW58MHx8fHwxNzY0ODU1ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "milk candy"
+    },
+    {
+      "id": "prod_img_18",
+      "description": "Mentos candy",
+      "imageUrl": "https://picsum.photos/seed/mentos/400/300",
+      "imageHint": "chewy mints"
+    },
+    {
+      "id": "prod_img_19",
+      "description": "XO Coffee Candy",
+      "imageUrl": "https://images.unsplash.com/photo-1661098945862-f87c4dc94933?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBjYW5keXxlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee candy"
+    },
+    {
+      "id": "prod_img_20",
+      "description": "Cloud 9 candy bar",
+      "imageUrl": "https://images.unsplash.com/photo-1626697556651-67ebdcb8cbd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaG9jb2xhdGUlMjBiYXJ8ZW58MHx8fHwxNzY0ODM2Mzc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate bar"
+    },
+    {
+      "id": "prod_img_21",
+      "description": "Chocnut candy",
+      "imageUrl": "https://images.unsplash.com/photo-1553790271-e480df1b886b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZWFudXQlMjBjaG9jb2xhdGV8ZW58MHx8fHwxNzY0ODU1ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "peanut chocolate"
+    },
+    {
+      "id": "prod_img_22",
+      "description": "Potchi gummy",
+      "imageUrl": "https://images.unsplash.com/photo-1674158286962-5cea2d937cb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHJhd2JlcnJ5JTIwZ3VtbXl8ZW58MHx8fHwxNzY0ODU1ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strawberry gummy"
+    },
+    {
+      "id": "prod_img_23",
+      "description": "Frutos Gummy Candy",
+      "imageUrl": "https://images.unsplash.com/photo-1682941232611-ee199377a12a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxndW1teSUyMGNhbmR5fGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gummy candy"
+    },
+    {
+      "id": "prod_img_24",
+      "description": "Coca-Cola bottle",
+      "imageUrl": "https://images.unsplash.com/photo-1643373976548-b6e76c05ef44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2RhJTIwYm90dGxlfGVufDB8fHx8MTc2NDgwNjc5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soda bottle"
+    },
+    {
+      "id": "prod_img_25",
+      "description": "Sprite bottle",
+      "imageUrl": "https://images.unsplash.com/photo-1711010345177-098657cab2da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzb2RhJTIwYm90dGxlfGVufDB8fHx8MTc2NDgwNjc5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soda bottle"
+    },
+    {
+      "id": "prod_img_26",
+      "description": "Royal bottle",
+      "imageUrl": "https://images.unsplash.com/photo-1591206253015-e38dffc7c00c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b3JhbmdlJTIwc29kYXxlbnwwfHx8fDE3NjQ3NzM3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orange soda"
+    },
+    {
+      "id": "prod_img_27",
+      "description": "Tang powder drink",
+      "imageUrl": "https://images.unsplash.com/photo-1706881812145-61f38a1d431c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqdWljZSUyMHBvd2RlcnxlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "juice powder"
+    },
+    {
+      "id": "prod_img_28",
+      "description": "Nestea powder drink",
+      "imageUrl": "https://images.unsplash.com/photo-1654923064639-834d2bf32716?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpY2VkJTIwdGVhfGVufDB8fHx8MTc2NDc5NzgzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iced tea"
+    },
+    {
+      "id": "prod_img_29",
+      "description": "Milo powder drink",
+      "imageUrl": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaG9jb2xhdGUlMjBkcmlua3xlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate drink"
+    },
+    {
+      "id": "prod_img_30",
+      "description": "Energen cereal drink",
+      "imageUrl": "https://images.unsplash.com/photo-1541634412512-34e187a1ad15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjZXJlYWwlMjBkcmlua3xlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cereal drink"
+    },
+    {
+      "id": "prod_img_31",
+      "description": "Wilkins bottled water",
+      "imageUrl": "https://images.unsplash.com/photo-1664714628878-9d2aa898b9e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2F0ZXIlMjBib3R0bGV8ZW58MHx8fHwxNzY0ODE3MzEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water bottle"
+    },
+    {
+      "id": "prod_img_32",
+      "description": "Lucky Me Pancit Canton",
+      "imageUrl": "https://images.unsplash.com/photo-1594100889583-a421e2b8265c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpbnN0YW50JTIwbm9vZGxlc3xlbnwwfHx8fDE3NjQ4NDczMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "instant noodles"
+    },
+    {
+      "id": "prod_img_33",
+      "description": "Lucky Me Beef Noodles",
+      "imageUrl": "https://images.unsplash.com/photo-1653697469188-c4737c327bba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bm9vZGxlJTIwc291cHxlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "noodle soup"
+    },
+    {
+      "id": "prod_img_34",
+      "description": "Nissin Cup Noodles",
+      "imageUrl": "https://images.unsplash.com/photo-1684011716913-436a11d535a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjdXAlMjBub29kbGVzfGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cup noodles"
+    },
+    {
+      "id": "prod_img_35",
+      "description": "Payless Pancit Canton",
+      "imageUrl": "https://images.unsplash.com/photo-1681136851377-420455dd3f98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aW5zdGFudCUyMG5vb2RsZXN8ZW58MHx8fHwxNzY0ODQ3MzI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "instant noodles"
+    },
+    {
+      "id": "prod_img_36",
+      "description": "Argentina Corned Beef",
+      "imageUrl": "https://images.unsplash.com/photo-1584663639452-b79f2cfecb0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW5uZWQlMjBiZWVmfGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canned beef"
+    },
+    {
+      "id": "prod_img_37",
+      "description": "Mega Sardines",
+      "imageUrl": "https://images.unsplash.com/photo-1714218949077-095e6768a7b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYW5uZWQlMjBzYXJkaW5lc3xlbnwwfHx8fDE3NjQ4NTU4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canned sardines"
+    },
+    {
+      "id": "prod_img_38",
+      "description": "555 Sardines",
+      "imageUrl": "https://images.unsplash.com/photo-1593969430155-d2b315c03c6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW5uZWQlMjBmaXNofGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canned fish"
+    },
+    {
+      "id": "prod_img_39",
+      "description": "Century Tuna",
+      "imageUrl": "https://images.unsplash.com/photo-1672529276739-c462c62d2113?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYW5uZWQlMjB0dW5hfGVufDB8fHx8MTc2NDg1MzUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canned tuna"
+    },
+    {
+      "id": "prod_img_40",
+      "description": "Silver Swan Soy Sauce",
+      "imageUrl": "https://images.unsplash.com/photo-1721024250728-e100fc947b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb3klMjBzYXVjZXxlbnwwfHx8fDE3NjQ4NTM1MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soy sauce"
+    },
+    {
+      "id": "prod_img_41",
+      "description": "Datu Puti Vinegar",
+      "imageUrl": "https://images.unsplash.com/photo-1733336748576-82854570ef01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2aW5lZ2FyJTIwYm90dGxlfGVufDB8fHx8MTc2NDg1MzUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vinegar bottle"
+    },
+    {
+      "id": "prod_img_42",
+      "description": "UFC Banana Ketchup",
+      "imageUrl": "https://images.unsplash.com/photo-1735027441013-032751c073e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxrZXRjaHVwJTIwYm90dGxlfGVufDB8fHx8MTc2NDg1NTgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ketchup bottle"
+    },
+    {
+      "id": "prod_img_43",
+      "description": "Minola Cooking Oil",
+      "imageUrl": "https://images.unsplash.com/photo-1682989132884-d769f70b6f89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb29raW5nJTIwb2lsfGVufDB8fHx8MTc2NDc5NjQwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking oil"
+    },
+    {
+      "id": "prod_img_44",
+      "description": "Safeguard Soap",
+      "imageUrl": "https://images.unsplash.com/photo-1650189608237-db034f45e552?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYXIlMjBzb2FwfGVufDB8fHx8MTc2NDgzNjM3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bar soap"
+    },
+    {
+      "id": "prod_img_45",
+      "description": "Head & Shoulders Sachet",
+      "imageUrl": "https://images.unsplash.com/photo-1631276016051-c9334bdf4d23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaGFtcG9vJTIwc2FjaGV0fGVufDB8fHx8MTc2NDg1MzUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shampoo sachet"
+    }
+  ]
+}
