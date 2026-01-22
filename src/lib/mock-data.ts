@@ -74,10 +74,13 @@ export const mockProducts: Product[] = [
   { id: 'prod_45', name: 'Head & Shoulders Sachet', description: 'Anti-dandruff shampoo.', cost: 5, price: 7, stock: 100, category: 'Personal Care & Hygiene', imageId: 'prod_img_45', barcode: '4800100234567' },
 ];
 
+// Store products in memory for add/edit functionality
+let productsList = [...mockProducts];
+
 export const getProducts = async (): Promise<Product[]> => {
   // Simulate network delay
   await new Promise(resolve => setTimeout(resolve, 100));
-  return mockProducts;
+  return productsList;
 };
 
 export const getCategories = async (): Promise<Category[]> => {
@@ -85,9 +88,6 @@ export const getCategories = async (): Promise<Category[]> => {
   await new Promise(resolve => setTimeout(resolve, 100));
   return mockCategories;
 }
-
-// Store products in memory for add/edit functionality
-let productsList = [...mockProducts];
 
 export const createProduct = async (productData: Omit<Product, 'id' | 'imageId'>): Promise<Product> => {
   await new Promise(resolve => setTimeout(resolve, 100));
@@ -121,10 +121,4 @@ export const updateProduct = async (productId: string, productData: Partial<Omit
 export const deleteProduct = async (productId: string): Promise<void> => {
   await new Promise(resolve => setTimeout(resolve, 100));
   productsList = productsList.filter(p => p.id !== productId);
-};
-
-// Override getProducts to use the in-memory list
-export const getProducts = async (): Promise<Product[]> => {
-  await new Promise(resolve => setTimeout(resolve, 100));
-  return productsList;
 };
